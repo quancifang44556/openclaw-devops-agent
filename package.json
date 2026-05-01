@@ -1,0 +1,39 @@
+{
+  "name": "openclaw-devops-agent",
+  "version": "1.0.0",
+  "description": "Automated code review, test generation & deploy verification powered by OpenClaw + MiMo",
+  "main": "dist/index.js",
+  "bin": {
+    "openclaw-devops": "./bin/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "ts-node src/cli.ts",
+    "test": "vitest run",
+    "pipeline": "node ./bin/cli.js"
+  },
+  "keywords": [
+    "openclaw",
+    "devops",
+    "ai-agent",
+    "code-review",
+    "test-generation",
+    "mimo",
+    "automation"
+  ],
+  "author": "your-username",
+  "license": "MIT",
+  "dependencies": {
+    "openclaw-sdk": "^1.0.0",
+    "typescript": "^5.4.0",
+    "glob": "^10.3.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "vitest": "^1.2.0",
+    "ts-node": "^10.9.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
